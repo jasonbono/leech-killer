@@ -170,10 +170,10 @@ async function runSetUp() {
 }
 
 chrome.runtime.onInstalled.addListener(async ({ reason, previousVersion }) => {
-  // Instagram arrived in 0.2.0. Add it to a list saved before then.
-  if (reason === "update" && previousVersion === "0.1.0") {
-    const { sites } = await getSettings();
-    await chrome.storage.local.set({ sites: [...new Set([...sites, "instagram.com"])] });
+  // Instagram was on the starting list in 0.2.0. Keep it for anyone updating from there.
+  if (reason === "update" && previousVersion === "0.2.0") {
+    const { sites } = await chrome.storage.local.get({ sites: ["linkedin.com", "instagram.com"] });
+    await chrome.storage.local.set({ sites });
   }
   setUp();
   if (reason === "install") chrome.runtime.openOptionsPage();

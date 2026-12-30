@@ -1,4 +1,4 @@
-export const DEFAULTS = { sites: ["linkedin.com", "instagram.com"], seconds: 30, awayMinutes: 10 };
+export const DEFAULTS = { sites: ["linkedin.com"], seconds: 30, awayMinutes: 10 };
 
 export const getSettings = () => chrome.storage.local.get(DEFAULTS);
 

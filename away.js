@@ -5,7 +5,7 @@
   let timer = null;
   let covered = false;
 
-  const getSettings = () => chrome.storage.local.get({ sites: ["linkedin.com", "instagram.com"], seconds: 30, awayMinutes: 10 });
+  const getSettings = () => chrome.storage.local.get({ sites: ["linkedin.com"], seconds: 30, awayMinutes: 10 });
 
   async function check() {
     // After the extension is reloaded or removed, this old copy can't do anything.

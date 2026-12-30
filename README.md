@@ -6,7 +6,7 @@ A Chrome extension that adds a wait before distracting sites load.
 - Listed sites are removed from Chrome's history, so the address bar stops suggesting them. This includes past visits and can't be undone.
 - LinkedIn's News and Puzzle Games boxes are hidden.
 
-The list starts with LinkedIn and Instagram. Click the extension's icon to change the sites or the wait.
+The list starts with LinkedIn. Click the extension's icon to change the sites or the wait.
 
 ## Install
 
