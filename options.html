@@ -1,0 +1,24 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Leech Killer</title>
+<link rel="icon" href="icons/32.png">
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.5 system-ui; max-width: 420px; margin: 60px auto; padding: 0 20px; }
+  label { display: block; font-weight: 600; margin: 24px 0 6px; }
+  textarea, input { font: inherit; box-sizing: border-box; padding: 8px; }
+  textarea { width: 100%; }
+  input { width: 90px; }
+  button { font: inherit; padding: 8px 20px; margin-top: 24px; }
+  h1 { display: flex; align-items: center; gap: 12px; }
+  #status { margin-left: 12px; }
+</style>
+<h1><img src="icons/128.png" width="48" height="48" alt=""> Leech Killer</h1>
+<label for="sites">Leeches, one per line</label>
+<textarea id="sites" rows="6" spellcheck="false"></textarea>
+<label for="seconds">Seconds to wait</label>
+<input id="seconds" type="number" min="1" max="600" step="1">
+<label for="away">Minutes away before an open tab waits again</label>
+<input id="away" type="number" min="0" max="600" step="1"> 0 turns this off
+<div><button id="save">Save</button><span id="status" role="status"></span></div>
+<script type="module" src="options.js"></script>
